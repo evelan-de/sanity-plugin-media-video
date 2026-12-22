@@ -1,11 +1,12 @@
-const { defineConfig } = require('@sanity/pkg-utils');
+import { defineConfig } from '@sanity/pkg-utils';
 
 const config = defineConfig({
   dist: 'dist',
   tsconfig: 'tsconfig.dist.json',
+  sideEffects: false,
 
   // Remove this block to enable strict export validation
-  extract: {
+  tsdoc: {
     rules: {
       'ae-incompatible-release-tags': 'off',
       'ae-internal-missing-underscore': 'off',
@@ -14,4 +15,4 @@ const config = defineConfig({
   },
 });
 
-module.exports = config;
+export default config;

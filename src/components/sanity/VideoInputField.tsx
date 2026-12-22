@@ -1,7 +1,8 @@
 import { Flex, Stack, TextInput } from '@sanity/ui';
 import React, { FC } from 'react';
 import ReactPlayer from 'react-player';
-import { StringInputProps, useTranslation } from 'sanity';
+import { StringInputProps } from 'sanity';
+import { useTranslation } from 'sanity/i18n';
 
 import { I18N_NAMESPACE } from '../../utils/constants';
 import GetThumbnailButton from './GetThumbnailButton';

@@ -1,5 +1,6 @@
 import { FC } from 'react';
-import { BooleanInputProps, useTranslation } from 'sanity';
+import { BooleanInputProps } from 'sanity';
+import { useTranslation } from 'sanity/i18n';
 
 import { I18N_NAMESPACE } from '../../utils/constants';
 import { ResourcesKeys } from '../../utils/i18n/resourceBundles';

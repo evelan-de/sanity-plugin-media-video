@@ -67,7 +67,7 @@ module.exports = {
     'unused-imports/no-unused-imports': 'error',
     'linebreak-style': ['warn', 'unix'],
   },
-  ignorePatterns: ['.eslintrc.js', '*.config.*'],
+  ignorePatterns: ['.eslintrc.cjs', '*.config.*'],
   overrides: [
     {
       files: ['*.ts', '*.tsx'],

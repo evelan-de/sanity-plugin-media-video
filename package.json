@@ -18,43 +18,32 @@
   "license": "MIT",
   "author": "Evelan <kontakt@evelan.de>",
   "sideEffects": false,
-  "type": "commonjs",
+  "type": "module",
   "style": "./dist/sanity-plugin-media-video.css",
   "exports": {
     ".": {
       "source": "./src/index.ts",
-      "import": "./dist/index.mjs",
-      "require": "./dist/index.js",
       "default": "./dist/index.js"
     },
     "./types": {
       "source": "./src/exports/types/index.ts",
-      "import": "./dist/types.mjs",
-      "require": "./dist/types.js",
       "default": "./dist/types.js"
     },
     "./renderer": {
       "source": "./src/exports/components/index.ts",
-      "import": "./dist/renderer.mjs",
-      "require": "./dist/renderer.js",
       "default": "./dist/renderer.js"
     },
     "./hooks": {
       "source": "./src/exports/hooks/index.ts",
-      "import": "./dist/hooks.mjs",
-      "require": "./dist/hooks.js",
       "default": "./dist/hooks.js"
     },
     "./contexts": {
       "source": "./src/exports/contexts/index.ts",
-      "import": "./dist/contexts.mjs",
-      "require": "./dist/contexts.js",
       "default": "./dist/contexts.js"
     },
     "./dist/sanity-plugin-media-video.css": "./dist/sanity-plugin-media-video.css",
     "./package.json": "./package.json"
   },
-  "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "typesVersions": {
     "*": {
@@ -79,9 +68,7 @@
     "renderer.js",
     "hooks.js",
     "contexts.js",
-    "sanity.json",
-    "src",
-    "v2-incompatible.js"
+    "src"
   ],
   "scripts": {
     "test": "vitest run",
@@ -98,7 +85,6 @@
   },
   "dependencies": {
     "@radix-ui/react-dialog": "1.1.15",
-    "@sanity/incompatible-plugin": "1.0.5",
     "@sanity/ui": "3.1.14",
     "react-intersection-observer": "9.16.0",
     "react-player": "2.16.1",
@@ -107,12 +93,12 @@
   "devDependencies": {
     "@commitlint/cli": "19.8.1",
     "@commitlint/config-conventional": "19.8.1",
-    "@sanity/pkg-utils": "10.4.13",
-    "@sanity/plugin-kit": "4.0.20",
+    "@sanity/pkg-utils": "14.3.6",
+    "@sanity/plugin-kit": "12.2.0",
     "@sanity/semantic-release-preset": "6.0.0",
     "@types/react": "19.2.14",
-    "@typescript-eslint/eslint-plugin": "8.57.2",
-    "@typescript-eslint/parser": "8.57.2",
+    "@typescript-eslint/eslint-plugin": "8.58.0",
+    "@typescript-eslint/parser": "8.58.0",
     "autoprefixer": "10.4.27",
     "clsx": "2.1.1",
     "eslint": "8.57.1",
@@ -129,27 +115,24 @@
     "postcss": "8.5.8",
     "prettier": "3.8.1",
     "prettier-plugin-packagejson": "2.5.22",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "sanity": "5.18.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanity": "^7.1.0",
     "sass": "1.98.0",
-    "styled-components": "6.3.12",
-    "typescript": "5.9.3",
+    "styled-components": "6.7.0",
+    "typescript": "^6.0.3",
     "vitest": "^4.1.2"
   },
   "peerDependencies": {
-    "react": "^19",
-    "sanity": "^5",
-    "sanity-plugin-mux-input": "^2.8.1",
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0",
+    "sanity-plugin-mux-input": "^6.0.0",
     "zod": "^4"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12"
   },
   "overrides": {
-    "sanity-plugin-mux-input": {
-      "sanity": "$sanity"
-    },
     "conventional-changelog-conventionalcommits": ">= 8.0.0"
   },
   "sanityPlugin": {
@@ -158,7 +141,25 @@
       "extensions": "js,ts,tsx,png,svg,gif,jpeg,css,scss"
     },
     "verifyPackage": {
+      "bannedFiles": false,
+      "oxfmt": false,
+      "oxlint": false,
       "scripts": false
+    }
+  },
+  "inlinedDependencies": {
+    "clsx": "2.1.1",
+    "uuid": "14.0.3"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.js",
+      "./types": "./dist/types.js",
+      "./renderer": "./dist/renderer.js",
+      "./hooks": "./dist/hooks.js",
+      "./contexts": "./dist/contexts.js",
+      "./dist/sanity-plugin-media-video.css": "./dist/sanity-plugin-media-video.css",
+      "./package.json": "./package.json"
     }
   }
 }

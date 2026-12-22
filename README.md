@@ -2,7 +2,7 @@
 
 A Sanity plugin for adding a media object (Image/Video) to your sanity studio schemas and displaying the media with built-in functionalities such as auto-play, custom PiP on scroll, etc.
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 - [Sanity Plugin Media Video](#sanity-plugin-media-video)
   - [🔌 Installation](#-installation)
